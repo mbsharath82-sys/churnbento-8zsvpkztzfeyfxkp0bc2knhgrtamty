@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://churnaut.com/sitemap.xml

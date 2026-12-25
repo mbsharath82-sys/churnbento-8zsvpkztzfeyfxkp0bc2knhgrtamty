@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Churnaut: your website, rewritten for each prospect</title>
+<meta name="claude:search" content="Marketing website for Churnaut, which personalises a website for prospects a sales team is already contacting. Visitors pick a role or type a company name and the whole panelled page rearranges, repaints and rewrites itself. Steel-framed colour panels with chrome joints and stretched type. Covers how it works, channels, Slack alerts, IP comparison, setup, pricing and FAQ.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Churnaut adds a secure token to the links you already send. When a prospect clicks, your headline, case study, logos and CTA change to fit them before the page paints. From $199 a month.">
+<link rel="canonical" href="https://churnaut.com/">
+<meta name="theme-color" content="#b4bbbe">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Your website, rewritten for each prospect you contact">
+<meta property="og:description" content="A secure token in the link tells your website who clicked. No IP guessing. About 2KB of script, set up in under 5 minutes.">
+<meta property="og:url" content="https://churnaut.com/">
+<meta property="og:image" content="https://churnaut.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<!-- Walls and paint are set from this attribute in CSS, so a returning visitor's version is right on the first paint. -->
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');try{
+var h=/^#for-(founder|sdr|revops)$/.exec(location.hash),s=JSON.parse(localStorage.getItem('churnaut-demo')||'{}');
+var r=h?h[1]:/^(founder|sdr|revops)$/.test(s.role)?s.role:s.company?'guest':'';if(r)d.dataset.role=r}catch(e){}})();
+</script>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/site.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://churnaut.com/#org","name":"Churnaut","legalName":"Churnaut Technologies Private Limited","url":"https://churnaut.com/","email":"contact@churnaut.com","identifier":"CIN U62099KA2026PTC223262","address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"}},
+{"@type":"SoftwareApplication","name":"Churnaut","applicationCategory":"BusinessApplication","operatingSystem":"Web","publisher":{"@id":"https://churnaut.com/#org"},"description":"Personalises your website for prospects you are already contacting. A secure token in the link is matched to the CRM record, and a lightweight script swaps the headline, case study, logos and CTA before the page paints.","offers":[
+{"@type":"Offer","name":"Starter","price":"199","priceCurrency":"USD","description":"Per month. 1 domain, 500 resolves, 5 rules, HubSpot sync, webhooks."},
+{"@type":"Offer","name":"Growth","price":"399","priceCurrency":"USD","description":"Per month. 3 domains, 5,000 resolves, unlimited rules, HubSpot, Pipedrive, Zoho, Scout AI."},
+{"@type":"Offer","name":"Pro","price":"799","priceCurrency":"USD","description":"Per month. 10 domains, unlimited resolves and rules, all CRM integrations, dedicated onboarding."}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does Churnaut identify anonymous visitors?","acceptedAnswer":{"@type":"Answer","text":"No. It recognises people who click a link you added a token to. Anyone who arrives another way sees your normal website."}},
+{"@type":"Question","name":"What happens if someone forwards the link?","acceptedAnswer":{"@type":"Answer","text":"A forwarded link still carries the original recipient's token. A colleague who opens it sees the page made for that recipient, and the visit is matched to that recipient's CRM record."}},
+{"@type":"Question","name":"Does it work for people at home?","acceptedAnswer":{"@type":"Answer","text":"Yes. Recognition comes from the token in the link, not from the network, so home broadband, mobile data and hotel Wi-Fi make no difference."}},
+{"@type":"Question","name":"Will it slow my site down?","acceptedAnswer":{"@type":"Answer","text":"The script is about 2KB and responds in under 45ms at the edge. The swap happens before the page paints, so visitors do not see the old version first."}},
+{"@type":"Question","name":"Which CRMs does it connect to?","acceptedAnswer":{"@type":"Answer","text":"Starter syncs with HubSpot. Growth connects to HubSpot, Pipedrive and Zoho. Pro includes all CRM integrations."}},
+{"@type":"Question","name":"What is a resolve?","acceptedAnswer":{"@type":"Answer","text":"One resolve is one click on a tokenised link that gets matched to a CRM record. Starter includes 500, Growth 5,000, and Pro is unlimited."}}]}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="bar-logo skin" href="#top">Churnaut</a>
+  <nav class="bar-nav skin" aria-label="Main">
+    <a href="#how">How it works</a><a href="#channels">Channels</a><a href="#alerts">Sales alerts</a><a href="#ip">Versus IP tools</a><a href="#setup">Setup</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="dock" hidden role="group" aria-label="Personalisation controls">
+    <button class="dock-what" type="button" popovertarget="diff"><b data-count>0</b><span>What changed for you</span></button>
+    <button class="dock-flip" type="button" role="switch" aria-checked="false" data-generic>Show generic</button>
+  </div>
+  <button class="bar-menu skin" type="button" popovertarget="menu">Menu</button>
+  <a class="bar-cta skin" href="#demo">Book a demo</a>
+</header>
+<nav id="menu" popover aria-label="Menu">
+  <a href="#how">How it works</a><a href="#channels">Channels</a><a href="#alerts">Sales alerts</a><a href="#ip">Versus IP tools</a><a href="#setup">Setup</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+</nav>
+
+<main id="main">
+
+<!-- ───────────── The adaptive board ───────────── -->
+<section id="top" class="board" aria-label="Overview">
+
+  <div class="tile t-lead"><div class="skin"><div class="pane"><div class="in">
+    <h1 data-k="h1" data-fit="lead">Your website, rewritten for each prospect you contact.</h1>
+    <div class="lead-foot">
+      <p data-k="sub">Churnaut adds a secure token to the links you already send. When a prospect clicks, your headline, case study, logos and CTA change to fit them before the page paints.</p>
+      <div class="acts"><a class="btn" href="#demo">Book a demo</a><a class="btn quiet" href="#how">See how it works</a></div>
+    </div>
+  </div></div></div></div>
+
+  <div class="tile t-pick"><div class="skin"><div class="pane"><div class="in">
+    <h2 class="line" data-k="pick">See this page adapt. Who are you?</h2>
+    <noscript><p>With JavaScript on, this page rearranges for a founder, an SDR leader or RevOps.</p></noscript>
+    <div class="roles" role="group" aria-label="Choose a role to adapt this page">
+      <button type="button" data-role-pick="founder" aria-pressed="false">Founder</button>
+      <button type="button" data-role-pick="sdr" aria-pressed="false">SDR leader</button>
+      <button type="button" data-role-pick="revops" aria-pressed="false">RevOps</button>
+    </div>
+    <form class="company" autocomplete="off">
+      <label for="company">Or your company</label>
+      <input id="company" name="company" type="text" maxlength="24" placeholder="Company name" enterkeyhint="go">
+      <button type="submit">Apply</button>
+    </form>
+    <p class="note">This menu is a demo. The real product recognises prospects from their link. Your answer stays in this browser.</p>
+  </div></div></div></div>
+
+  <div class="tile t-link"><div class="skin"><div class="pane"><div class="in">
+    <h2 class="line" data-k="link">Each link carries a secure token</h2>
+    <p class="url" data-url><span>brindle.example/</span><b data-token>7Fq2xL9r</b></p>
+    <div class="row"><a class="door" href="#channels">See every channel</a><button class="mini-btn" type="button" data-new-token>New token</button></div>
+  </div></div></div></div>
+  <div class="tile t-link2" inert><div class="skin"><div class="pane"><div class="in">
+    <h2 class="line">LinkedIn message to Tom</h2>
+    <p class="url"><span>brindle.example/</span><b data-token>Kd84mWzP</b></p>
+  </div></div></div></div>
+  <div class="tile t-link3" inert><div class="skin"><div class="pane"><div class="in">
+    <h2 class="line">WhatsApp to Ines</h2>
+    <p class="url"><span>brindle.example/</span><b data-token>vT3hJ6bN</b></p>
+  </div></div></div></div>
+
+  <div class="tile t-swap"><div class="skin"><div class="pane"><div class="in">
+    <h2 class="line" data-k="swap">One page, three visitors</h2>
+    <div class="mini" data-mini>
+      <p class="mini-h" data-part="h"><span>Route planning for busy depots</span></p>
+      <p class="mini-c" data-part="c"><span>Case study: Pell Haulage</span></p>
+      <p class="mini-l" data-part="l"><span><i>Varno</i><i>Tollgate</i><i>Pell</i></span></p>
+      <p class="mini-a" data-part="a"><span>See how it works</span></p>
+    </div>
+    <div class="who" role="group" aria-label="Choose who is visiting the example site">
+      <button type="button" data-who="none" aria-pressed="true">No token</button>
+      <button type="button" data-who="priya" aria-pressed="false">Priya</button>
+      <button type="button" data-who="tom" aria-pressed="false">Tom</button>
+    </div>
+  </div></div></div></div>
+
+  <div class="tile t-alert"><div class="skin"><div class="pane"><div class="in">
+    <h2 class="line" data-k="alert">Then Slack tells you</h2>
+    <div class="slack">
+      <p class="slack-by"><i aria-hidden="true">S</i><b>Scout AI</b> <span>in #sales</span></p>
+      <p class="slack-t"><b data-x="who">Priya Raman</b> at <b data-x="co">Fernhollow Foods</b> opened your email link. Read Pricing twice, then the Larkmoor Dairy case study.</p>
+      <p class="slack-t more">Try opening with chilled delivery windows.</p>
+    </div>
+    <a class="door wide" href="#alerts">See Scout AI</a>
+  </div></div></div></div>
+
+  <div class="tile t-setup"><div class="skin"><div class="pane"><div class="in">
+    <h2 data-k="setup" data-fit=".5 90">Live in under 5 minutes</h2>
+    <pre class="code" aria-label="Example snippet"><code>&lt;script src="…/churnaut.js"
+  data-site="<b data-x="site">brindle</b>"&gt;&lt;/script&gt;</code></pre>
+    <p class="more" data-k="setupsub">About 2KB of script. Under 45ms at the edge.</p>
+    <a class="door wide" href="#setup">See setup</a>
+  </div></div></div></div>
+  <div class="tile t-crm" inert><div class="skin"><div class="pane"><div class="in">
+    <h2 class="line">Token in, record out</h2>
+    <dl class="rec">
+      <div><dt>Token</dt><dd><mark>7Fq2xL9r</mark></dd></div>
+      <div><dt>Contact</dt><dd>Priya Raman</dd></div>
+      <div><dt>Company</dt><dd data-x="co">Fernhollow Foods</dd></div>
+      <div><dt>Industry</dt><dd>Food distribution</dd></div>
+      <div><dt>Stage</dt><dd>Proposal sent</dd></div>
+      <div><dt>Owner</dt><dd>Maya</dd></div>
+    </dl>
+  </div></div></div></div>
+
+  <div class="tile t-ip"><div class="skin"><div class="pane"><div class="in">
+    <h2 data-k="ip" data-fit=".6 110">No guessing from IP addresses</h2>
+    <p class="more" data-k="ipsub">Recognition comes from the link, so it works for buyers at home.</p>
+    <a class="door wide" href="#ip">Compare with IP tools</a>
+  </div></div></div></div>
+
+  <div class="tile t-price"><div class="skin"><div class="pane"><div class="in">
+    <h2 data-k="price" data-fit=".62 150">From $199</h2>
+    <p class="more" data-k="pricesub">A month, for 500 tokenised clicks.</p>
+    <a class="door wide" href="#pricing">See plans</a>
+  </div></div></div></div>
+  <div class="tile t-price2" inert><div class="skin"><div class="pane"><div class="in">
+    <h2 data-fit=".62 150" data-min="2">Growth $399</h2><p class="more">5,000 clicks and Scout AI.</p>
+  </div></div></div></div>
+  <div class="tile t-price3" inert><div class="skin"><div class="pane"><div class="in">
+    <h2 data-fit=".62 150" data-min="2">Pro $799</h2><p class="more">Unlimited clicks, every CRM.</p>
+  </div></div></div></div>
+</section>
+
+<!-- ───────────── How it works ───────────── -->
+<section id="how" class="sec" aria-labelledby="how-h">
+  <div class="grid">
+    <div class="tile c16 how-head"><div class="skin"><div class="in"><h2 id="how-h" tabindex="-1" data-fit="1 260">One link does four jobs</h2></div></div></div>
+    <div class="tile c8"><div class="skin"><div class="in end"><p class="big" data-k="how">You keep sending the messages you already send. Churnaut does the rest between the click and the first paint.</p></div></div></div>
+  </div>
+  <div class="pin"><ol class="steps">
+    <li class="tile s1"><div class="skin"><div class="in">
+      <h3 data-word>Token</h3>
+      <div class="stage"><p class="s-url"><span>brindle.example/<wbr>chilled</span><b data-type>?c=7Fq2xL9r</b></p></div>
+      <p class="step-p">A secure token is added to the link you send in an email, LinkedIn message, PDF, newsletter, SMS or WhatsApp.</p>
+      <p class="step-r" aria-hidden="true">7Fq2xL9r</p>
+    </div></div></li>
+    <li class="tile s2"><div class="skin"><div class="in">
+      <h3 data-word>Match</h3>
+      <div class="stage"><dl class="rec big-rec">
+        <div data-at=".15"><dt>Token</dt><dd><mark>7Fq2xL9r</mark></dd></div>
+        <div data-at=".3"><dt>Contact</dt><dd>Priya Raman, Head of Operations</dd></div>
+        <div data-at=".45"><dt>Company</dt><dd data-x="co">Fernhollow Foods</dd></div>
+        <div data-at=".6"><dt>Industry</dt><dd>Food distribution</dd></div>
+        <div data-at=".75"><dt>Owner</dt><dd>Maya</dd></div>
+      </dl></div>
+      <p class="step-p">On click, the token is matched to the CRM record. The company comes from your data, not from an IP address.</p>
+      <p class="step-r" aria-hidden="true">Priya Raman</p>
+    </div></div></li>
+    <li class="tile s3"><div class="skin"><div class="in">
+      <h3 data-word>Swap</h3>
+      <div class="stage"><div class="page">
+        <div class="pg-h flip" data-at=".25"><span>Route planning for busy depots</span><span data-x="ph">Every chilled drop, on time</span></div>
+        <div class="pg-c flip" data-at=".42"><span>Case study: Pell Haulage</span><span>Case study: Larkmoor Dairy</span></div>
+        <div class="pg-l flip" data-at=".59"><span class="lg"><i>Varno</i><i>Tollgate</i><i>Pell</i></span><span class="lg"><i>Larkmoor</i><i>Frostwell</i><i>Greycombe</i></span></div>
+        <div class="pg-a flip" data-at=".76"><span>See how it works</span><span>Plan a chilled route</span></div>
+      </div></div>
+      <p class="step-p">A lightweight script swaps the headline, case study, logos and CTA before the page paints.</p>
+      <p class="step-r" aria-hidden="true">Every chilled drop, on time</p>
+    </div></div></li>
+    <li class="tile s4"><div class="skin"><div class="in">
+      <h3 data-word>Alert</h3>
+      <div class="stage"><div class="slack big-slack">
+        <p class="slack-by" data-at=".2"><i aria-hidden="true">S</i><b>Scout AI</b> <span>in #sales, for Maya</span></p>
+        <p class="slack-t" data-at=".35"><b>Priya Raman</b> at <b data-x="co">Fernhollow Foods</b> opened your email link.</p>
+        <p class="slack-t" data-at=".55">Read Pricing twice, then the Larkmoor Dairy case study.</p>
+        <p class="slack-t" data-at=".75">Try opening with chilled delivery windows.</p>
+      </div></div>
+      <p class="step-p">With Scout AI, the account owner gets a Slack alert summarising the visit.</p>
+    </div></div></li>
+  </ol></div>
+</section>
+
+<!-- ───────────── Channels ───────────── -->
+<section id="channels" class="sec" aria-labelledby="ch-h">
+  <div class="grid">
+    <div class="tile c24 ch-head"><div class="skin"><div class="in"><h2 id="ch-h" tabindex="-1" data-fit="1 210">Put it anywhere a link goes</h2><p class="big" data-k="ch">Same tools, same messages. The only thing that changes is the end of the link.</p></div></div></div>
+  </div>
+  <div class="chans">
+    <div class="tile ch-email open"><div class="skin"><button type="button" aria-expanded="true" aria-controls="m1">Email</button><div class="msg" id="m1"><div><p class="msg-m">Subject: Chilled routes for <span data-x="co">Fernhollow Foods</span></p><p>Hi Priya, here’s the page I mentioned on Tuesday. It covers your two northern depots.</p><p class="lk">brindle.example/<wbr>chilled<b>?c=7Fq2xL9r</b></p><p>Maya</p></div></div></div></div>
+    <div class="tile ch-li"><div class="skin"><button type="button" aria-expanded="false" aria-controls="m2">LinkedIn</button><div class="msg" id="m2"><div><p class="msg-m">Direct message to Tom Adair</p><p>Thanks for connecting, Tom. This answers your question about same-day branches.</p><p class="lk">brindle.example/<wbr>pharmacy<b>?c=Kd84mWzP</b></p></div></div></div></div>
+    <div class="tile ch-pdf"><div class="skin"><button type="button" aria-expanded="false" aria-controls="m3">PDF</button><div class="msg" id="m3"><div><p class="msg-m">Proposal, page 4</p><p>See the plan running on a live map. The link in this copy of the proposal belongs to one reader.</p><p class="lk">brindle.example/<wbr>map<b>?c=Rn5cYu2H</b></p></div></div></div></div>
+    <div class="tile ch-news"><div class="skin"><button type="button" aria-expanded="false" aria-controls="m4">Newsletter</button><div class="msg" id="m4"><div><p class="msg-m">The Depot Letter, issue 12</p><p>One newsletter goes out. Each subscriber’s copy carries a different token, so each click opens a different page.</p><p class="lk">brindle.example/<wbr>winter<b>?c=Gx91pLsE</b></p></div></div></div></div>
+    <div class="tile ch-sms"><div class="skin"><button type="button" aria-expanded="false" aria-controls="m5">SMS</button><div class="msg" id="m5"><div><p class="msg-m">Text to Ines Duarte</p><p>Hi Ines, Maya from Brindle. Your route plan is ready to look at:</p><p class="lk">brindle.example/r<b>?c=vT3hJ6bN</b></p></div></div></div></div>
+    <div class="tile ch-wa"><div class="skin"><button type="button" aria-expanded="false" aria-controls="m6">WhatsApp</button><div class="msg" id="m6"><div><p class="msg-m">Chat with Ines Duarte</p><p>Morning! Here’s the store-by-store version you asked for.</p><p class="lk">brindle.example/<wbr>stores<b>?c=Zq7wB4kM</b></p></div></div></div></div>
+  </div>
+</section>
+
+<!-- ───────────── Sales alerts ───────────── -->
+<section id="alerts" class="sec" aria-labelledby="al-h">
+  <div class="scout">
+    <div class="tile sc-head"><div class="skin"><div class="in"><h2 id="al-h" tabindex="-1" data-fit=".62 200">Every visit, summed up in Slack</h2><p class="big" data-k="al">Scout AI reads what the prospect did on your site and sends the account owner a short summary. It’s included in Growth.</p></div></div></div>
+    <div class="tile sc-log"><div class="skin"><div class="in"><h3 class="line">What you did on this page</h3><ol class="log" data-log><li><span>Opened the page</span><time>now</time></li></ol></div></div></div>
+    <div class="tile sc-msg"><div class="skin"><div class="in">
+      <div class="slack huge">
+        <p class="slack-by"><i aria-hidden="true">S</i><b>Scout AI</b> <span>in #sales</span></p>
+        <p class="slack-t" data-scout>A visitor opened churnaut.com and is reading about sales alerts.</p>
+        <p class="slack-t hint" data-scout-tip></p>
+      </div>
+      <p class="note">Written in your browser from your own visit, to show the format. Nothing was sent anywhere.</p>
+    </div></div></div>
+  </div>
+</section>
+
+<!-- ───────────── Versus IP tools ───────────── -->
+<section id="ip" class="sec" aria-labelledby="ip-h">
+  <div class="tile ip-ctl"><div class="skin"><div class="in">
+    <p class="big" data-k="ipl">Move Priya around and see what each method can tell you.</p>
+    <div class="seg" role="group" aria-label="Where is the visitor?">
+      <button type="button" data-net="office" aria-pressed="false">At the office</button><button type="button" data-net="home" aria-pressed="true">At home</button><button type="button" data-net="mobile" aria-pressed="false">On mobile data</button><button type="button" data-net="fwd" aria-pressed="false">Link forwarded</button>
+    </div>
+  </div></div></div>
+  <div class="versus" data-net="home">
+    <h2 id="ip-h" tabindex="-1"><span data-half="us">It reads the link,</span> <span data-half="ip">not the IP address</span></h2>
+    <div class="tile v-us"><div class="skin"><div class="in"><h3>What Churnaut sees</h3><p class="v-big" data-v="us">Priya Raman, Fernhollow Foods</p><p data-v="uss">Matched from the token in the link. The network doesn’t matter.</p></div></div></div>
+    <div class="tile v-ip"><div class="skin"><div class="in"><h3>What an IP tool sees</h3><p class="v-big" data-v="ip">A home broadband provider</p><p data-v="ips">No company and no person.</p></div></div></div>
+  </div>
+  <div class="tile ip-foot"><div class="skin"><div class="in"><p class="big">The trade-off: Churnaut only recognises people you’ve sent a link to. Anyone else sees your normal site, and no company name is guessed.</p></div></div></div>
+</section>
+
+<!-- ───────────── Setup ───────────── -->
+<section id="setup" class="sec" aria-labelledby="se-h">
+  <div class="setup">
+    <div class="tile se-head"><div class="skin"><div class="in">
+      <h2 id="se-h" tabindex="-1" data-fit=".5 200">One script and you’re live</h2>
+      <p class="big" data-k="se">Paste it, connect your CRM and write your first rule. Setup takes under 5 minutes.</p>
+    </div></div></div>
+    <div class="tile se-code"><div class="skin"><div class="in">
+      <div class="tabs" role="tablist" aria-label="Setup steps">
+        <button role="tab" type="button" id="tb1" aria-controls="tp1" aria-selected="true">Paste</button>
+        <button role="tab" type="button" id="tb2" aria-controls="tp2" aria-selected="false" tabindex="-1">Mark</button>
+        <button role="tab" type="button" id="tb3" aria-controls="tp3" aria-selected="false" tabindex="-1">Rule</button>
+      </div>
+      <div class="tp" role="tabpanel" id="tp1" aria-labelledby="tb1"><p>Add one line to your site’s head.</p><pre class="code" tabindex="0"><code>&lt;script
+  src="https://cdn.churnaut.example/c.js"
+  data-site="YOUR-SITE-ID"&gt;
+&lt;/script&gt;</code></pre></div>
+      <div class="tp" role="tabpanel" id="tp2" aria-labelledby="tb2" hidden><p>Mark what’s allowed to change.</p><pre class="code" tabindex="0"><code>&lt;h1 data-swap="headline"&gt;…&lt;/h1&gt;
+&lt;article data-swap="case-study"&gt;…&lt;/article&gt;
+&lt;ul data-swap="logos"&gt;…&lt;/ul&gt;
+&lt;a data-swap="cta"&gt;…&lt;/a&gt;</code></pre></div>
+      <div class="tp" role="tabpanel" id="tp3" aria-labelledby="tb3" hidden><p>Say who sees what, using fields from your CRM.</p><pre class="code" tabindex="0"><code>when  industry is "Food distribution"
+show  headline   "Every chilled drop, on time"
+      case-study "Larkmoor Dairy"
+      logos      food
+      cta        "Plan a chilled route"</code></pre></div>
+      <div class="row"><button class="btn" type="button" data-copy-code>Copy example</button><p class="note">Illustrative code. Your account gives you the exact snippet.</p></div>
+    </div></div></div>
+    <div class="tile se-kb"><div class="skin"><p class="kb" data-kb aria-hidden="true"></p><div class="in"><h3 data-fit=".7 170" data-min="2">About 2KB</h3><p>Beside this are 2,048 characters. The whole script is about that size.</p></div></div></div>
+    <div class="tile se-ms"><div class="skin"><div class="in"><h3 data-fit="1 130">Under 45ms</h3><div class="cells" data-cells="3" aria-hidden="true"></div><p>A 60Hz screen draws 60 frames a second. An edge response takes fewer than three of them.</p></div></div></div>
+    <div class="tile se-min"><div class="skin"><div class="in"><h3 data-fit="1 130">Under 5 min</h3><div class="cells" data-cells="5" aria-hidden="true"></div><p>There are 60 minutes in an hour. Setup takes fewer than five of them.</p></div></div></div>
+  </div>
+</section>
+
+<!-- ───────────── Pricing ───────────── -->
+<section id="pricing" class="sec" aria-labelledby="pr-h">
+  <div class="grid"><div class="tile c24 pr-head"><div class="skin"><div class="in">
+    <div class="pr-top"><h2 id="pr-h" tabindex="-1">Pricing</h2><p class="big" data-k="pr">Billed monthly in US dollars. Every plan starts with the same 2KB script.</p></div>
+    <p class="pr-say" data-fit="1 170" data-say aria-hidden="true">2,000 clicks a month? That’s Growth.</p>
+    <label class="rail"><span>How many tokenised clicks do you expect each month?</span><input type="range" id="clicks" min="0" max="100" value="58" aria-valuetext="2,000 clicks, Growth plan"></label>
+  </div></div></div></div>
+  <div class="plans" data-plan="growth">
+    <article class="tile p-starter"><div class="skin"><div class="in"><h3>Starter</h3><p class="amt" data-fit="1 260">$199</p><p class="per">a month</p><p class="sum" aria-hidden="true">1 domain, 500 resolves, 5 rules, HubSpot sync and webhooks.</p><ul><li>1 domain</li><li>500 resolves</li><li>5 rules</li><li>HubSpot sync</li><li>Webhooks</li></ul></div></div></article>
+    <article class="tile p-growth"><div class="skin"><div class="in"><h3>Growth</h3><p class="amt" data-fit="1 260">$399</p><p class="per">a month</p><p class="sum" aria-hidden="true">3 domains, 5,000 resolves, unlimited rules, HubSpot, Pipedrive, Zoho and Scout AI.</p><ul><li>3 domains</li><li>5,000 resolves</li><li>Unlimited rules</li><li>HubSpot, Pipedrive and Zoho</li><li>Scout AI</li></ul></div></div></article>
+    <article class="tile p-pro"><div class="skin"><div class="in"><h3>Pro</h3><p class="amt" data-fit="1 260">$799</p><p class="per">a month</p><p class="sum" aria-hidden="true">10 domains, unlimited resolves and rules, all CRM integrations, dedicated onboarding.</p><ul><li>10 domains</li><li>Unlimited resolves</li><li>Unlimited rules</li><li>All CRM integrations</li><li>Dedicated onboarding</li></ul></div></div></article>
+  </div>
+</section>
+
+<!-- ───────────── FAQ ───────────── -->
+<section id="faq" class="sec" aria-labelledby="fq-h">
+  <div class="faq">
+    <div class="tile fq-head"><div class="skin"><div class="in"><h2 id="fq-h" tabindex="-1" data-fit=".9 230">Common questions</h2></div></div></div>
+    <div class="fq-list">
+      <details class="tile" name="faq" open><summary class="skin">Does Churnaut identify anonymous visitors?</summary><p>No. It recognises people who click a link you added a token to. Anyone who arrives another way sees your normal website.</p></details>
+      <details class="tile" name="faq"><summary class="skin">What happens if someone forwards the link?</summary><p>A forwarded link still carries the original recipient’s token. A colleague who opens it sees the page made for that recipient, and the visit is matched to that recipient’s CRM record.</p></details>
+      <details class="tile" name="faq"><summary class="skin">Does it work for people at home?</summary><p>Yes. Recognition comes from the token in the link, not from the network, so home broadband, mobile data and hotel Wi-Fi make no difference.</p></details>
+      <details class="tile" name="faq"><summary class="skin">Will it slow my site down?</summary><p>The script is about 2KB and responds in under 45ms at the edge. The swap happens before the page paints, so visitors don’t see the old version first.</p></details>
+      <details class="tile" name="faq"><summary class="skin">Which CRMs does it connect to?</summary><p>Starter syncs with HubSpot. Growth connects to HubSpot, Pipedrive and Zoho. Pro includes all CRM integrations.</p></details>
+      <details class="tile" name="faq"><summary class="skin">What is a resolve?</summary><p>One resolve is one click on a tokenised link that gets matched to a CRM record. Starter includes 500, Growth 5,000, and Pro is unlimited.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── Demo ───────────── -->
+<section id="demo" class="sec" aria-labelledby="de-h">
+  <div class="demo">
+    <div class="tile de-head"><div class="skin"><div class="in"><h2 id="de-h" tabindex="-1" data-fit="1 420">Book a demo</h2></div></div></div>
+    <div class="tile de-mail"><div class="skin"><div class="in">
+      <dl class="mail">
+        <div><dt>To</dt><dd><a href="mailto:contact@churnaut.com">contact@churnaut.com</a></dd></div>
+        <div><dt>Subject</dt><dd data-mail="s">Churnaut demo</dd></div>
+        <div><dt>Message</dt><dd data-mail="b">Hi, I’d like to see Churnaut on our website. When could we talk?</dd></div>
+      </dl>
+      <div class="acts"><a class="btn" data-mailto href="mailto:contact@churnaut.com?subject=Churnaut%20demo">Open in your email app</a><button class="btn quiet" type="button" data-copy-mail>Copy address</button></div>
+    </div></div></div>
+    <div class="tile de-side"><div class="skin"><div class="in end"><p class="big" data-k="de">Tell us your domain and your CRM. We’ll show you the swap on a page like yours.</p></div></div></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="letters" aria-hidden="true"><span class="tile"><span class="skin">C</span></span><span class="tile"><span class="skin">h</span></span><span class="tile"><span class="skin">u</span></span><span class="tile"><span class="skin">r</span></span><span class="tile"><span class="skin">n</span></span><span class="tile"><span class="skin">a</span></span><span class="tile"><span class="skin">u</span></span><span class="tile"><span class="skin">t</span></span></div>
+  <div class="legal skin">
+    <p><b>Churnaut Technologies Private Limited</b><br>Bengaluru, India. CIN U62099KA2026PTC223262</p>
+    <nav aria-label="Footer"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="mailto:contact@churnaut.com">contact@churnaut.com</a></nav>
+    <p>People, companies and visits in the examples are fictional.</p>
+  </div>
+</footer>
+
+<!-- ───────────── What changed for you ───────────── -->
+<div id="diff" popover aria-label="What changed for you">
+  <h2 data-diff-h>Changed for you</h2>
+  <ul data-diff></ul>
+  <p class="note">This is a demo of adapting. With the real product, your prospect’s link does the choosing.</p>
+  <div class="acts"><button class="mini-btn" type="button" data-copy-link>Copy a link to this version</button><button class="mini-btn" type="button" data-reset>Start over</button></div>
+</div>
+<p class="sr" role="status" data-status></p>
+</body>
+</html>

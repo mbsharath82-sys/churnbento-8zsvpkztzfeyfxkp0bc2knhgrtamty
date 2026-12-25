@@ -1,0 +1,26 @@
+# Churnaut
+
+> Churnaut personalises your website for prospects you are already reaching out to. A secure token in the link is matched to a CRM record, and the page changes before it paints.
+
+## How it works
+1. A secure token is added to links in email, LinkedIn, PDFs, newsletters, SMS or WhatsApp.
+2. On click, the token is matched to the CRM record.
+3. A lightweight script swaps the headline, case study, logos and CTA before the page paints.
+4. With Scout AI, the account owner gets a Slack alert summarising the visit.
+
+## Facts
+- Script size: about 2KB. Response: under 45ms at the edge. Setup: under 5 minutes.
+- It does not guess a company from an IP address, so it works for remote buyers.
+- A forwarded link still carries the original recipient's token.
+- It recognises people who click a tokenised link. It does not identify anonymous visitors.
+
+## Pricing (US dollars, per month)
+- Starter, $199: 1 domain, 500 resolves, 5 rules, HubSpot sync, webhooks.
+- Growth, $399: 3 domains, 5,000 resolves, unlimited rules, HubSpot, Pipedrive, Zoho, Scout AI.
+- Pro, $799: 10 domains, unlimited resolves and rules, all CRM integrations, dedicated onboarding.
+
+## Contact
+- Book a demo: contact@churnaut.com
+- Company: Churnaut Technologies Private Limited, Bengaluru, India. CIN U62099KA2026PTC223262
+
+The role picker on https://churnaut.com/ is a demo of an adapting page. The real product recognises prospects from their link. People and companies in the site's examples are fictional.
